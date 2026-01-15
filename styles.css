@@ -1,0 +1,108 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url('blue_bg.png');
+  background-size: cover;
+  background-repeat: round;
+  background-position: center;
+	color: #fff; 
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+header {
+  height: 96px;
+  overflow: hidden;
+  width: max-content;
+  margin: 0 auto 0 auto;
+}
+
+header img {
+  height: 50px;
+  display: block;
+  margin: 25px 0 0 0;
+}
+
+h1 {
+  display: inline-block;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  position: relative;
+  top: -0.6em;
+  font-size: 2.4em;
+  padding: 0 0 0 0.5em;
+  margin: 0;
+  text-align: center;
+}
+
+h2 {
+  color: #ff9914;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 0.7em 0;
+  padding: 0;
+  text-align: center;
+}
+
+h3 {
+  text-align: center;
+}
+
+section {
+  padding: 1em;
+  width: max-content;
+  margin: 0 auto 0 auto;
+}
+
+table {
+  margin: auto;
+}
+
+td, th {
+  padding: 0.3em 2em 0.3em 2em;
+  background: rgba(255, 255, 255, 0.904);
+}
+
+th:last-child {
+  padding: 0;
+}
+
+tr:nth-child(2) td {
+  padding-top: 0.6em;
+}
+
+th {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  border-bottom: 1px solid #6f7381;
+  font-weight: bold;
+  color: #35353a;
+}
+
+td {
+  color: black;
+}
+
+p {
+  margin-bottom: 1.6em;
+}
+
+.important {
+  color: #ffffff;
+}
+
+td.output {
+  color: #041a57;
+  font-weight: bold;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+}
